@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 60px;
+  background: #0d1321;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #e63946;
+}
+
+.nav-links a {
+  margin-left: 36px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #e63946;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  background: #1b2434;
+
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.05) 60%);
+}
+
+.badge-breaking {
+  position: absolute;
+  top: 30px;
+  left: 32px;
+  z-index: 2;
+
+  background: #e02424;
+  color: #ffffff;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 32px;
+  right: 32px;
+  z-index: 2;
+
+  color: #ffffff;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.25;
+  max-width: 700px;
+  margin-bottom: 14px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  max-width: 480px;
+  color: #e8e8e8;
+}
+
+.container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 50px 60px 30px;
+}
+
+.top-stories h2,
+.about-us h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 28px;
+}
+
+.news-card {
+  position: relative;
+  top: 0;
+
+  display: flex;
+  gap: 24px;
+  margin-bottom: 36px;
+  transition: top 0.2s ease;
+}
+
+.news-card:hover {
+  top: -4px;
+}
+
+.news-card img {
+  width: 170px;
+  height: 128px;
+  object-fit: cover;
+  background: #d9d9d9;
+
+  flex-shrink: 0;
+}
+
+.news-card-text h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.news-card-text p {
+  font-size: 15px;
+  color: #555555;
+  margin-bottom: 10px;
+}
+
+.read-more {
+  color: #e02424;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.about-us {
+  background: #eef0f2;
+  border-radius: 6px;
+  padding: 36px 40px;
+  margin-top: 30px;
+}
+
+.about-us p {
+  font-size: 15px;
+  color: #444444;
+  max-width: 600px;
+}
+
+.whatsapp-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25d366;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.08);
+}
+
+.site-footer {
+  background: #0d1321;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 20px;
+  font-size: 14px;
+  margin-top: 50px;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 16px 24px;
+  }
+
+  .nav-links a {
+    margin-left: 14px;
+    font-size: 13px;
+  }
+
+  .hero {
+    height: 380px;
+  }
+
+  .hero-text h1 {
+    font-size: 26px;
+  }
+
+  .container {
+    padding: 36px 24px;
+  }
+
+  .news-card {
+    flex-direction: column;
+  }
+
+  .news-card img {
+    width: 100%;
+    height: 180px;
+  }
+}
